@@ -156,10 +156,7 @@ safaridriver
 ehthumbs.db
 Thumbs.db
 
-# Large data files
-*.csv
-*.xlsx
-*.json
+
 !requirements.txt
 !package.json
 

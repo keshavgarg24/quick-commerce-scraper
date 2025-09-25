@@ -1,0 +1,4153 @@
+{
+  "summary": {
+    "total_products": 778,
+    "products_with_images": 196,
+    "products_without_images": 582,
+    "products_with_multiple_images": 194,
+    "image_coverage_percentage": 25.19280205655527,
+    "image_statistics": {
+      "total_images": 4502,
+      "avg_images_per_product": 22.96938775510204,
+      "max_images_in_single_product": 35,
+      "min_images_in_single_product": 1
+    }
+  },
+  "products_without_images": [
+    {
+      "Product_Name": "Cadbury 5 Star 10.1g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury 5 Star 21gm",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury 5 Star 33g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury 5 Star 3D 42g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Choco Bakes 18g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Choco Bakes 57.5g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Choco Shots 16.2g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Choco Shots 8g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Crispello Chocolate 35g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Dairy Milk 46g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Dairy Milk 105g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Dairy Milk 13.2g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Dairy Milk 21g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Dairy Milk 5.5g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Dairy Milk lolly pop 8g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Gems 17g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Gems more chocolaty 23.g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Gems Surprise Ball 15.8 Gm",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Mini Treats Assorted Chocolate Bars",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Perk 10g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Perk 20g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Silk Fruit & Nut 129g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Silk Oreao 40g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Silk Roast Almond 58g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Temptions Rum & Raisins 70g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Hersheys Chocolate Syrup, 200g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 87
+    },
+    {
+      "Product_Name": "Nestle Kit Kat Coated Wafer 19 Gm",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Snickers Chocolate Sticks 22g",
+      "Category": "Chocolates",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ALPENLIEBE GOLD STRAWBERRY 360GM",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ALPENLIEBE GOLD TOFFEE 360GM",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cadbury Choclairs 7N 19.6g",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "FRU Juice Jelly Fun Pack 14.4g",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle Kismi Toffees 245 Gm",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle LondonDerry Candy MRP.50",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PARLE LONDONDERRY TOFFEE 198G",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PARLE MAZELO TOFFEE 198G",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PARLE MELODY 100 MRP",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PARLE MELODY 3.128KG",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle Orange Bite Toffee 195G",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Tic Tac Mouth Freshner Set",
+      "Category": "Candies & Gum",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Bourbon Biscuits 100g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Good Day Chocochip Bisc 33g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Jimjam Cream Bisc 138g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Nutri Choice Diges Bisc 100g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Nutri Choice Diges Bisc 960g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Tiger Krunch Choco Bisc 400g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Tiger Krunch Choco Biscuit 63g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Treat Croissant - Cocoa Creme Filling 45 g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mom's Magic Rich Butter Biscuits 58g",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle G Gold 1Kg",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle Gluco 100g MRP.10",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle Gluco 800g MRP.100",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle Krack Jack 400g MRP.80",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle Krack Jack 63g MRP.10",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle Monaco 400g MRP.80",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Parle Monaco 58g MRP.10",
+      "Category": "Biscuits & Cookies Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Act II Popcorn Butter Lover 35g",
+      "Category": "Chips",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Priyagold Snacks 180g",
+      "Category": "Namkeen",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Priyagold Snacks Zig Zag Classic Salted Biscuits 350 Gm",
+      "Category": "Namkeen",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Brooke Bond Taaza Masala Chaska Tea 250 Gm",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "RED LABEL NATURAL TEA 250G",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "RED LABEL TEA 250G",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "RED LABEL TEA 500G",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TAJ MAHAL TEA 250G",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TAJ MAHAL TEA 500G",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TATA TEA AGNI 1KG",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TATA TEA ELAICHI AGNI 1KG",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TATA TEA GOLD 500G",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TATA TEA PREMIUM 100G",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LIPTON GREEN TEA HONEY LEMON",
+      "Category": "Tea",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "NESCAFE CLASIC COFFEE 200G",
+      "Category": "Coffee & Instant Premix",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nescafe Coffee 180g + Mug Free",
+      "Category": "Coffee & Instant Premix",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TATA COFFEE GOLD 50G",
+      "Category": "Coffee & Instant Premix",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "REAL JUICE LITCHI 1LTR",
+      "Category": "Juices & Fruit Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "REAL JUICE MIXED 1LTR",
+      "Category": "Juices & Fruit Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "REAL JUICE PINEAPPLE 1LTR",
+      "Category": "Juices & Fruit Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "REAL JUICE POMOGRANATE 1 LTR",
+      "Category": "Juices & Fruit Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "REAL JUICE POMOGRANATE 180ML*30",
+      "Category": "Juices & Fruit Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "REAL LITCHI 180ML*30",
+      "Category": "Juices & Fruit Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "REAL MIX 180ML*30",
+      "Category": "Juices & Fruit Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLUCON D ORANGE 125 G",
+      "Category": "Syrups & Powdered Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLUCON-D NIMBU 1 KG",
+      "Category": "Syrups & Powdered Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLUCON-D REGULAR 1KG + ORANGE 300G FREE",
+      "Category": "Syrups & Powdered Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLUCON-D REGULAR 250G",
+      "Category": "Syrups & Powdered Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TANG LEMON 500G",
+      "Category": "Syrups & Powdered Drinks",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "BOURN VITTA CHOCOLATE JAR 1KG",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "BOURN VITTA CHOCOLATE JAR 200G",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bournvita Chocolate Nutrition Drink 500 g",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR CHWAYANPRAS 500G HONEY FREE 50G",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR HONEY 400G BOGO",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HITKARY HONEY 1KG",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HITKARY HONEY 500g",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HORLICKS CHOCOLATE JAR 5--G",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Honey 250g",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Honey 500g",
+      "Category": "Health Supplements & Vitamins",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dabur Hajmola 100p(Regular).",
+      "Category": "Ayurvedic Medicines",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dabur Imli Digestive Tablets, 120 pcs",
+      "Category": "Ayurvedic Medicines",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 85
+    },
+    {
+      "Product_Name": "HAJMOLA JAR",
+      "Category": "Ayurvedic Medicines",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Hajmola Mr.Aam 100gm",
+      "Category": "Ayurvedic Medicines",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Iodex Balm 16g",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MOOV CRM REG 10GM",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Moov Pain Relief Cream 4g",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Moov Pain Relieft Cream, 20g",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 91
+    },
+    {
+      "Product_Name": "Vicks Baby Rub 25 Ml",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VICKS BABYRUB 50ML",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vicks Inhaler 0.5ml",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vicks Vapo Rub 25 Ml",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vicks Vapo Rub 10 Ml",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vicks Vapo Rub 5 Ml",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vicks Vapo Rub 50 Ml",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Zandu Balm 8ml",
+      "Category": "Balms & Bandages",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "CLOSE UP 10 MRP",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "CLOSE UP 20 MRP (6+1 Free)",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "CLOSE UP RED TOOTHPASTE 2*150G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate 360° Floss-Tip Toothbrush B2G1",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate Bubble Fruit Flavour 80g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate CHARCOAL CLEAN 120gm",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate Gentle Clean Toothbrush 8N",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate Gentle Sensitive Tooth Brush 4 In 1 Pack",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate Max Fresh Mouthwash (Peppermint) 250 Ml",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate Motu Patlu Kids Toothpaste 80g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COLGATE SENSITIVE 160G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COLGATE STRONG TEETH 38G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COLGATE STRONG TEETH TOOTHPASTE 300G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COLGATE STRONG TEETH TOOTHPASTE 500G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate Super Flex Toothbrush 13N",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate Toothbrush Extra Clean 6PK",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate Toothpaste Kids (0-2 years) 70g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgate ZigZag Anti-bacterial Toothbrush",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colgatew Kids 2+ Toothbrush",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR LAL DANT MANJAN 150g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR MANJAN 50G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR RED PASTE 100G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR RED PASTE 200G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR RED PASTE 36G (6+1 FREE)",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR RED PASTE 75G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Himalaya Complete Care Toothpaste 150g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral B Cavity Defense Extra Soft 3 N",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral B Charcoal Extract 4 N",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral B Criss Cross Sft B2G2",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral B Criss Cross Soft Toothbrush, B2G1",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 91
+    },
+    {
+      "Product_Name": "Oral B Gum Care B2G2 Toothbrush",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral B Neem Extract Soft Toothbrush 6 In 1",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral B Sen. X Deep Clean 2N",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral B Sen.Gum Pro Clean Soft Tootbrush 4 N",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral-B Cavity Defense Soft.Toothbrush 6PKT",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral-B Crisscross Toothbrush B2G2",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Oral-B Shiny Clean Toothbrush 13N",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Dantkanti Toothpaste 20g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pepsodent Toothpaste (170g)",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SENSODYNE FRESH GEL 3*150G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SENSODYNE FRESH GEL 75G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sensodyne Fresh Gel Paste 150g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sensodyne Fresh Gel Paste 40g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SENSODYNE FRESH MINT 150G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SENSODYNE FRESH MINT 3*150G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SENSODYNE FRESH MINT 75G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sensodyne Fresh Mint Paste 75g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SENSODYNE RAPID RELIFF 80G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SENSODYNE REPAIR & PROTECT 70G",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vicco Fennel Herbal ToothPaste 200g",
+      "Category": "Oral Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Clean & Clear Foaming FW 100 Ml",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Clean & Clear Foaming FW 50 Ml",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DENVER Deep Cleanse FW 100g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "EVERYUTH LEMON & CHERRY FACEWASH 150G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Everyuth Naturals Tan Removal",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Everyuth Purifying Neem FW 150g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Everyuth Tulsi Turmeric FW 150g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Everyuth Walnut & Apricot Scrub 25g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "FAIR & HANDSOME INSTANT RADIANCE FACEWASH 150G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fair and Handsome 15Gm",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fair And Handsome Instant Radiance FW 50g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fem Saffron & Milk Bleach 40g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Garnier Acno Fight FW 50g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Garnier Bright Vitamin-C FW 100g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Garnier Charcoal Black Mask 28g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Garnier Glow Hyaluron Mask 28g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Garnier Vitamin C Serum Cream - 23g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Garnier Vitamin C Serum Cream - 45g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Garnier Vitamin C Serum FW - 50g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLOW & LOVELY BB CREAM 18G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLOW & LOVELY BB CREAM 18G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLOW & LOVELY FACEWASH 100G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLOW & LOVELY FACEWASH 20G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Glow & Lovely Rapid Action Men Facewash 50g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GLOW AND LOVELY BRIGHT GLOW FACEWASH 100 GM",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Himalaya Kesar FW 50g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HIMALAYA NEEM FACEWASH 150ML",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Himalaya Neem FW 100ml",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Himalaya Neem FW 50ml",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Himalaya Turmeric FW 50g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Medimix Anti Pimple Face Wash 100ml",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Medimix Anti Pimple Face Wash 175ml",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Men All-in-1 FW 100g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "NIVEA MEN FACEWASH DARK SPOT",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OLAY LUMINOUS FOAMING CLEANSER 100G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OLAY LUMINOUS VITAMIN C SERUM 30ML",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OLAY NATURAL AURA DAY SPF 15 50G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PONDS ACTIVATED CHARCOAL DETOX FACEWASH 100G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PONDS ACTIVATED CHARCOAL DETOX FACEWASH 150G",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Ponds BB Niacinamide (Vitamin B3) FW 100g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Ponds BB Niacinamide (Vitamin B3) FW 50g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Ponds BB Serum Cream - SPF-15 24g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Ponds BB Serum Cream - SPF-15 35g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Ponds Light Non-Oily Fresh Feel 49gm",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pond's Vitamin-E + Glycerine Light Moisturiser 25 Ml",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "White Tone Face Powder 30g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "White Tone Soft&Smooth Face Cream 15g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "White Tone Soft&Smooth Face Cream 25g",
+      "Category": "Face Cream & Face Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Axe Denim Shaving Cream 30g",
+      "Category": "Shaving",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DETTOL LATHER SHAVING CREAM FRESH CITRUS PINE 60G+18G",
+      "Category": "Shaving",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Gillette Presto Ready Shaver B1G3",
+      "Category": "Shaving",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vi-John Claming Aqua Shaving Foam 200ml",
+      "Category": "Shaving",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vi-john Shaving cream 124g",
+      "Category": "Shaving",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vi-john Shaving cream 30g",
+      "Category": "Shaving",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bajaj Almond Oil 114ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bajaj Almond Oil 190ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bajaj Almond Oil 285ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bajaj Almond Oil 50ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "BIOTIQUE HAIR COLOUR 1 NO NATURAL BLACK 50G+110ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "BIOTIQUE HAIR COLOUR 4 NO BROWN 50G+110ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Clear Hair Oil 150ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Clear Hair Oil 75ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR AMLA HAIR OIL 136ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR AMLA HAIR OIL 223ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR AMLA HAIR OIL 323ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR AMLA HAIR OIL 450ML + 90ML BOTTLE FREE",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR AMLA HAIR OIL 63ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DABUR LAL TAIL 200ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GARNIER BLACK NATURALS 1.0 DEEP BLACK COLOUR 20 ML+20G",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GARNIER BLACK NATURALS 2.0 ORIGINAL BLACK COLOUR 20 ML+20G",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GARNIER BLACK NATURALS 3.0 BROWN BLACK COLOUR 20 ML+20G",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GARNIER BLACK NATURALS 3.16 BURGUNDY COLOUR 20 ML+20G",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "GARNIER BLACK NATURALS 4.0 NATURAL BROWN COLOUR 20 ML+20G",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Godrej Natural Black 1.00 12Ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Godrej Natural Brown 4.00 12Ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HAIR & CARE ALOE VERA OIL 48ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HAIR & CARE OIL 500ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Indulekha Bringha Oil 50ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Keo Karpin oil 100 ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Keo Karpin oil 200 ml",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LIVON SERUM 45ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "STREAX SHINE HAIR SERUM 50ML",
+      "Category": "Hair Oil & Color",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Clinic Plus Egg Protein Shmapoo 80ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE 10 IN 1 SHINE REVIVE HAIR MASK 300ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dove Anti Dandruf Care Shampoo 80ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE ANTI DANDRUFF CARE SHAMPOO 650ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE DAILY SHINE SHAMPOO 340ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dove Dandruff Care Shampoo 180ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dove Dryness Care Shampoo 75ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE INTENSE REPAIR SHAMPOO 340ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE SHAMPOO 5.5ML HAIR FALL RESCUE 5.5ML*384",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE SHAMPOO 5.5ML INTENSE REPAIR 5.5ML*384",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "H & S ACTIVE PROTECT SHAMPOO + CONDITIONER 650ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "H&S S&S Anti-Dandruff Shampoo 180ml+72ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "H&S SS Anti Dandruff Shampoo 340ml+75ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HEAD & SHOULDERS COOL MENTHOL SHAMPOO 650ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HEAD & SHOULDERS SMOOTH & SILKY SHAMPOO 650ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Indulekha Bringa Shampoo 100ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "L'Oréal Paris 6 Oil Nourish Conditioner 71.5ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Loreal Paris Fall Resist Conditioner 71.5ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Loreal Paris Fall Resist Shampoo 75 ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PANTENE HAIR FALL CONTROUL SHAMPOO 650ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PANTENE SILKY SMOOTH SHAMPOO 650ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali KK Aloevera Shampoo 180ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Kk Milk Protein Shampoo 180ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Kk Natural Shampoo 180ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SUNSILK BLACK SHINE SHAMPOO 650ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sunsilk Nourishing Soft & Smooth Shampoo 360 Ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sunsilk Nourishing Soft & Smooth Shampoo 650 Ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Tresemme Hairfall Defense+Shampoo 580 ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Tresseme Keratin Smooth Shampoo 85ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Joy Intense Moisture Body Lotion 400ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Coco Nourish Body Lotion 200 ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Coco Nourish Body Lotion 400 ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Coco Nourish Body Lotion 400 ml",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VASELINE DEEP MOISTURE BODY LOTION 45ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VASELINE GLUTA HYA LOTION 200ML",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VASELINE PETROLEUM GELLY 40G",
+      "Category": "Shampoos & Conditioners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Black Code Deo 165ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Blaze Deo 150ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Goat Deo 150ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Hamilton Deo 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Honour Deo 165ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Honour Deo 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Imperial Deo 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Sporting Club Victor Deo 165ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Sporting Club Volt Deo 165ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Denver Talc Black Code 100g",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dermi Cool Prickly Heat Powder 90g",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ENGAGE WOMEN INTRIGUE 150ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "EVA DOLL 150ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "EVA WILD 200ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "FOGG MARCO 175ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "FOGG NAPOLEAN 175ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "FOGG PARADISE 175ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "FOGG ROYAL 175ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "KamaSutra Dare Deo 150ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Fresh Natural Deo 150 ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Fresh Women Natural Roll 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Men Deep Impact Roll On 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Men Fresh Active Roll On 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "NIVEA MEN FRESH POWER ROLL ON 48ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "NIVEA NATURAL GLOW SMOOTH SKIN ROLL ON 50ML",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Nivea Whitening Women Roll On 50 Ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "NYCIL GERM EXPERT COOL CLASIC 150G + 50G",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Park Avenue Cool Blue Deo150ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Park Avenue Neo Spray 150ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Park Avenue Voyage Spray, 150ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 86
+    },
+    {
+      "Product_Name": "PONDS TALCUM POWDER DREAM FLOWER 100G",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pond's Dream Flower Fragrant Talcum Powder 400 Gm",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PONDS MAGIC TALCUM POWDER 400G",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Rexona Deodorant Aloe Vera 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Rexona Deodorant Powder Dry 50ml.",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Rexona Roll-On Fresh 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Rexona Roll-On Powder Dry 50ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Set Wet Party Shine Styling Gel 50 Ml",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Set Wet Styling Casually Cool Hair Gel 50 Gm",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Set Wet Styling Shine Everyday Hair Gel 50 Gm",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Wild Stone Ultra Sensual Talc 50g",
+      "Category": "Deo & Talc",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bajaj Almond Moisturizing Soap 3 X 125g",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE CREAM BAR 100G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE CREAM BAR 3*75G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fiama Bathing Bar 125g*5N",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Himalaya Neem & Turmeric Soap 125g*4N",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Lifebuoy Lemon & Aloe Soap 41g",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LIFEBUOY SOAP 4*48G * 54",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LIFEBUOY SOAP 4*75G * 36",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Liril Cooling Mint Soap 125 Gm 4 Pcs",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LUX FLAWLESS WHITE SOAP 4*44G * 54PC",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LUX FLAWLESS WHITE SOAP 5*75G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LUX FRESH GLOW SOAP 3*150G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LUX RADIANT GLOW PINK SOAP 5*75G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MARGO NEEM SOAP 4*75G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MARGO NEEM SOAP 5*100G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PEARS BAR GREEN 75G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PEARS GLYCERIN SOAP 100G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "PEARS GLYCERIN SOAP 60G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pears Naturale Bath Soap 4*125g",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VIVEL ALOEVERA SOAP 4*150G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VIVEL SET 5*90G",
+      "Category": "Soaps & Body Wash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DETTOL HANDWASH BOTTLE 1 LTR",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DETTOL HANDWASH REFILL POUCH",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dettol Skin Care HW Pump 200ml",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOVE DEEPLY NOURISING HANDWASH 900ML",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sani Fresh Rose Handwash 1.5L",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SANTOOR HANDWASH 750ML",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Stan Fresh Handwash Mint 750Ml",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Stan Fresh Neem Handwash 1.5Ltr",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Stan Fresh Sandal Handwash 1.5L",
+      "Category": "Handwash & Sanitizers",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Stan Fresh Dishwash Pouch 500ml",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VIM BAR 300G",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vim Dishwash Liquid 2l Pouch",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VIM LIQUID 1 LTR",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VIM LIQUID 2 LTR",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VIM LIQUID 750ML",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vim Liquid MRP 20 140 Ml",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vim Pudina Liquid Dishwash 125ml",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VIM TUB 500G",
+      "Category": "Dishwash",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ARIEL MATIC FRONT LOAD 6KG + 1LTR LIQUID FREE",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ARIEL MATIC FRONT LOAD LIQUID 1LTR",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ARIEL MATIC TOP LOAD 6KG + 1LTR LIQUID FREE",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COMFORT BLUE 860ML",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COMFORT FABRIC CONDIONER BLUE 860ML",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COMFORT FABRIC CONDIONER PINK 860ML",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COMFORT FABRIC CONDITIONER LILY FRESH PINK 2LTR",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COMFORT GREEN 860ML",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Godrej Ezee Liquid 250g",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Godrej Ezee Liquid 500g",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Revive Instant Starch 50g",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "RIN ALA 500ML",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "RIN DETERGENT 1KG",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "RIN SET 4*250G",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SAFEWASH B1G1 + 750ML SANTOOR HANDWASH",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SE Matic TL Powder 6 Kg +Free 500 Ml TL Liquid",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SURF EXCEL 1KG*12",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SURF EXCEL 500GM*24",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SURF EXCEL 75GM*120",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SURF EXCEL QUICK WASH 500G*32",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SURF EXCEL SET 4*200G",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "SURF EXCEL SET 4*200G",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TIDE BLUE BAR 250G",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TIDE BLUE BAR 4*100G",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TIDE DETERGENT 500G",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TIDE MATIC FRONT LOAD 2 LTR + 200ML",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TIDE MATIC SEMI-AUTO & HANDWASH LIQUID 1LTR",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "TIDE NATURAL DETERGENT 1 KG",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "UJALA SUPREME FABRIC WHITENER 250ML",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vanish Oxi Action Liquid 400 Ml",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "WHEEL 10MRP*60",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "WHEEL 1KG*25",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "WHEEL 2KG*12 MRP-138",
+      "Category": "Fabric Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COLIN GLASS CLEANER 250ML",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COLIN GLASS CLEANER 500ML",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Colin Glass cleaner 500ml*3",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "COLIN PUMP COMBO 500ML*3",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Gainda Black Phenyle Floor Cleaner 1 Ltr",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Gainda Black Phenyle Floor Cleaner 5 Ltr",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Lizol Citrus 1L",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LIZOL FLOOR CLEANER 5 LTR",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LIZOL FLOOR CLEANER 500ML",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Lizol Floral 1L",
+      "Category": "Glass and Floor cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOMEX TOILET CLEANER 1 LTR BLUE",
+      "Category": "Toilet Cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOMEX TOILET CLEANER 1 LTR GREEN",
+      "Category": "Toilet Cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "DOMEX TOILET CLEANER 1 LTR LIGHT BLUE",
+      "Category": "Toilet Cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HARPIC 1 LTR",
+      "Category": "Toilet Cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HARPIC BATHROOM 1 LTR",
+      "Category": "Toilet Cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Harpic Drain Xpert Powder 360g",
+      "Category": "Toilet Cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HARPIC TOILET CLEANER 600ML",
+      "Category": "Toilet Cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sani Fresh Ultra Shine Toilet Cleaner 1L Free Odonil 48g",
+      "Category": "Toilet Cleaner",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL AIR FRESHENER BLOCK JASMINE 50G",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL AIR FRESHENER BLOCK LAVENDER 50G",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL AIR FRESHENER BLOCK ORCHID 50G",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL AIR FRESHENER BLOCK ROSE 50G",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL BLOCK 4*72G",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL ROOM SPRAY FLORAL 220ML",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL ROOM SPRAY JASMINE 220ML",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL ROOM SPRAY ROSE 220ML",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ODONIL ROOM SPRAY SANDAL 220ML",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Odonil Zipper Blissful Citrus Air Freshner 10 Gm",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Odonil Zipper Joyful Lavender Air Freshner 10 Gm",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Odonil Zipper Soulful Jasmine Air Freshner 10 Gm",
+      "Category": "Air Fresheners",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ALL OUT ULTRA FLORAL REFILL 45ML",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "ALL OUT ULTRA MACHINE + 2 REFILL",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "All Out's Ultra Power+ Slider",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Baygon Max Cockroach Killer Spray 400 Ml",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Baygon Max Mosquito And Fly Killer Spray 400 Ml",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Comfort Mosquitoes Sticks 13N",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Good Kinight Flash Machine+2 Refill",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Good Knight Activ+ Low Smoke Coil -10N",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Good knight Gold Flash Combo 45ml",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Good Knight Liquid Refill 45ml",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Good Knight Smoke Coil 14N",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HIT LIME 200ML",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Maxo a-grade 12 hours protection mosquito coils 10 units",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Maxo Refill 45Ml",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mortein Power Booster Mosquito Repellents coils 10N",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Odomos Mosquito ( Vitamin-E & Almond Oil ) 100 Gm + 23g",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Odomos Mosquito ( Vitamin-E & Almond Oil ) 50 Gm",
+      "Category": "Insecticide & Repellent Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Baby Silicone Nipple",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bonne Feeding Bottle 150ml",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bonne Feeding Bottle 250ml",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HIMALAYA BABY CREAM 100ML",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HIMALAYA BABY MASSAGE OIL 200ML",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HIMALAYA BABY MASSAGE OIL 50ML",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HIMALAYA BABY POWDER 200G",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "HIMALAYA BABY POWDER 50G",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Himalaya HappyBaby Gift Pack 7'S",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Johnson's Baby Gift Set 5 Items",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Johnson's Baby Gift Set Combination Pack of 9",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Johnson's Baby Lotion 200 ml",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Johnson's Baby Shampoo 100ml",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Johnson's Baby shampoo 50ml",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "LITTLE CHAMPS BABY DYPERS SMALL 78U",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamy Poko Pants S 60N",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MAMY POKO PANTS XL",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MamyPoko Extra Absorb NB 32N",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MamyPoko Pants L 44N",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MamyPoko Pants M 48",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MAMYPOKO PANTS M22",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MamyPoko Pants XL 36N",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard L 1N",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard L 28",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard M 1N",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard M 8",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard M30",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard NB 1N",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard NB 42",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard S 1N",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard XL 22",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mamypoko Standard XL6",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "MEDIKER 50ML",
+      "Category": "Baby Care",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sofy Bodyfeet Pads XL 6N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sofy Slim Pads XL 7N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Stayfree Cottony Regular 18 N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Stayfree Cottony XL 18 N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Stayfree Secure Regular XL 6 N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "STAYFREE SECURE XL 12 UNITS",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vwash Liquid 100ml",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vwash Liquid 20ml",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Whisper Choice Night (XXL) 6N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Whisper Choice Regular 6N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Whisper Choice Ultra 6 N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Whisper Sanitary Pads XXL 18N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Whisper Sanitary Pads XXL 40 N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Whisper Ultra Xl+ 15N",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "WHISPER ULTRA PADS 30U",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "WHISPER ULTRA SANTARY PADS XL+ 48U",
+      "Category": "Female Hygiene",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Durex Dote Condoms",
+      "Category": "Intimacy",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Durex Extra Thin Condoms",
+      "Category": "Intimacy",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Kamasutra Chocolate Condoms 10U",
+      "Category": "Intimacy",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Kamasutra Dotted Condoms 3N",
+      "Category": "Intimacy",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Veet Hair Removal Cream 50g",
+      "Category": "Intimacy",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "VEET PROFESSIONAL SENSITIVE SKIN BODY & LEGS ALMOND OIL & CORNFLOWER SCENT 8 PRE-COATED WAX STRIPS",
+      "Category": "Intimacy",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OMFED Full Cream Milk 500ml",
+      "Category": "OMFED Milk (Local Odisha Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OMFED Full Cream Milk 1L",
+      "Category": "OMFED Milk (Local Odisha Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OMFED Toned Milk 500ml",
+      "Category": "OMFED Milk (Local Odisha Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OMFED Toned Milk 1L",
+      "Category": "OMFED Milk (Local Odisha Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OMFED Fresh Curd 400g",
+      "Category": "OMFED Milk (Local Odisha Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "OMFED Fresh Curd 200g",
+      "Category": "OMFED Milk (Local Odisha Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pragati Full Cream Milk 500ml",
+      "Category": "Pragati Milk (Leading Private Brand in Odisha)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pragati Full Cream Milk 1L",
+      "Category": "Pragati Milk (Leading Private Brand in Odisha)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pragati Toned Milk 500ml",
+      "Category": "Pragati Milk (Leading Private Brand in Odisha)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pragati Fresh Curd 400g",
+      "Category": "Pragati Milk (Leading Private Brand in Odisha)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pragati Paneer 200g",
+      "Category": "Pragati Milk (Leading Private Brand in Odisha)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Amul Gold Milk 500ml",
+      "Category": "Amul Products (National Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Amul Fresh Curd 400g",
+      "Category": "Amul Products (National Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Amul Fresh Paneer 200g",
+      "Category": "Amul Products (National Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vijaya Full Cream Milk 500ml",
+      "Category": "Vijaya Milk (Strong in Eastern India)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vijaya Full Cream Milk 1L",
+      "Category": "Vijaya Milk (Strong in Eastern India)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vijaya Fresh Curd 200g",
+      "Category": "Vijaya Milk (Strong in Eastern India)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Britannia Cheese Slices 200g",
+      "Category": "Butter & Cheese",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pragati Ice Cream Vanilla 1L",
+      "Category": "Ice Creams",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pragati Ice Cream Strawberry 1L",
+      "Category": "Ice Creams",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Kwality Walls Cornetto",
+      "Category": "Ice Creams",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Kwality Walls Magnum",
+      "Category": "Ice Creams",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Aashirvaad Shudh Chakki Atta 5Kg",
+      "Category": "Aashirvaad Atta (Most Popular Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Aashirvaad Shudh Chakki Atta 10Kg",
+      "Category": "Aashirvaad Atta (Most Popular Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pillsbury Chakki Fresh Atta 1Kg",
+      "Category": "Pillsbury Atta (Popular Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pillsbury Chakki Fresh Atta 5Kg",
+      "Category": "Pillsbury Atta (Popular Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pillsbury Multigrain Atta 5Kg",
+      "Category": "Pillsbury Atta (Popular Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fortune Chakki Fresh Atta 1Kg",
+      "Category": "Fortune Atta (Adani Wilmar)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fortune Chakki Fresh Atta 5Kg",
+      "Category": "Fortune Atta (Adani Wilmar)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Rajdhani MP Sharbati Atta 5Kg",
+      "Category": "Rajdhani Brand",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Atta 5Kg",
+      "Category": "Patanjali Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Sooji 500g",
+      "Category": "Patanjali Products",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fortune Toor Dal 1Kg",
+      "Category": "Toor/Arhar Dal",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "NABARNA Toor Dal (Odisha Famous Brand)",
+      "Category": "Toor/Arhar Dal",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Vedaka Toor Dal 1Kg",
+      "Category": "Toor/Arhar Dal",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Rajdhani Moong Dal 1Kg",
+      "Category": "Moong Dal",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fortune Moong Dal 500g",
+      "Category": "Moong Dal",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fortune Chana Dal 500g",
+      "Category": "Chana Dal",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Rajdhani Urad Dal 1Kg",
+      "Category": "Urad Dal",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fortune Urad Dal 500g",
+      "Category": "Urad Dal",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Madhur Pure & Hygienic Sugar 1Kg",
+      "Category": "Madhur Sugar (Popular in Eastern India)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Madhur Pure & Hygienic Sugar 5Kg",
+      "Category": "Madhur Sugar (Popular in Eastern India)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dhampure White Sugar 1Kg",
+      "Category": "Dhampure Sugar (Sulphur-Free Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dhampure White Sugar 5Kg",
+      "Category": "Dhampure Sugar (Sulphur-Free Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Fortune White Sugar 1Kg",
+      "Category": "Fortune Sugar",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Captain Cook Salt 1Kg",
+      "Category": "Salt Brands",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dhara Sunflower Oil 1L",
+      "Category": "Dhara Oil (Mother Dairy Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dhara Mustard Oil 1L",
+      "Category": "Dhara Oil (Mother Dairy Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Dhara Groundnut Oil 1L",
+      "Category": "Dhara Oil (Mother Dairy Brand)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sundrop Sunflower Oil 1L",
+      "Category": "Sundrop Oil",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sundrop Heart Oil 1L",
+      "Category": "Sundrop Oil",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Gemini Sunflower Oil 1L",
+      "Category": "Gemini Oil (High Quality)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Freedom Sunflower Oil 1L",
+      "Category": "Freedom Oil (Popular in Odisha)",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Sunflower Oil 1L",
+      "Category": "Patanjali Oil",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Patanjali Mustard Oil 1L",
+      "Category": "Patanjali Oil",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mango (Kesar)",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mango (Local Varieties)",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Banana (Robusta)",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Banana (Red Banana)",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Papaya",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Guava",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Pomegranate",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Apple (Shimla)",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Grapes (Green/Black)",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Orange (Nagpur)",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Sweet Lime",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Watermelon",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Coconut (Fresh)",
+      "Category": "Local Odisha Favorites",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Onion",
+      "Category": "Essential Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Potato",
+      "Category": "Essential Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Tomato",
+      "Category": "Essential Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Green Chilli",
+      "Category": "Essential Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Ginger",
+      "Category": "Essential Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Garlic",
+      "Category": "Essential Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Spinach (Palak)",
+      "Category": "Leafy Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Coriander Leaves",
+      "Category": "Leafy Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Curry Leaves",
+      "Category": "Leafy Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Mint Leaves",
+      "Category": "Leafy Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cauliflower",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cabbage",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Carrot",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Beans (French)",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Brinjal",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Okra (Bhindi)",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Capsicum",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Cucumber",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Bottle Gourd",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    },
+    {
+      "Product_Name": "Ridge Gourd",
+      "Category": "Other Popular Vegetables",
+      "Sub_Category": "",
+      "Match_Type": "Matched",
+      "Match_Score": 100
+    }
+  ],
+  "category_breakdown": {
+    "Chocolates": 28,
+    "Candies & Gum": 12,
+    "Biscuits & Cookies Products": 16,
+    "Chips": 1,
+    "Namkeen": 2,
+    "Tea": 11,
+    "Coffee & Instant Premix": 3,
+    "Juices & Fruit Drinks": 7,
+    "Syrups & Powdered Drinks": 5,
+    "Health Supplements & Vitamins": 10,
+    "Ayurvedic Medicines": 4,
+    "Balms & Bandages": 12,
+    "Oral Care": 50,
+    "Face Cream & Face Wash": 48,
+    "Shaving": 6,
+    "Hair Oil & Color": 28,
+    "Shampoos & Conditioners": 36,
+    "Deo & Talc": 41,
+    "Soaps & Body Wash": 21,
+    "Handwash & Sanitizers": 9,
+    "Dishwash": 9,
+    "Fabric Care": 33,
+    "Glass and Floor cleaner": 10,
+    "Toilet Cleaner": 8,
+    "Air Fresheners": 12,
+    "Insecticide & Repellent Products": 17,
+    "Baby Care": 33,
+    "Female Hygiene": 16,
+    "Intimacy": 6,
+    "OMFED Milk (Local Odisha Brand)": 6,
+    "Pragati Milk (Leading Private Brand in Odisha)": 5,
+    "Amul Products (National Brand)": 3,
+    "Vijaya Milk (Strong in Eastern India)": 3,
+    "Butter & Cheese": 1,
+    "Ice Creams": 4,
+    "Aashirvaad Atta (Most Popular Brand)": 2,
+    "Pillsbury Atta (Popular Brand)": 3,
+    "Fortune Atta (Adani Wilmar)": 2,
+    "Rajdhani Brand": 1,
+    "Patanjali Products": 2,
+    "Toor/Arhar Dal": 3,
+    "Moong Dal": 2,
+    "Chana Dal": 1,
+    "Urad Dal": 2,
+    "Madhur Sugar (Popular in Eastern India)": 2,
+    "Dhampure Sugar (Sulphur-Free Brand)": 2,
+    "Fortune Sugar": 1,
+    "Salt Brands": 1,
+    "Dhara Oil (Mother Dairy Brand)": 3,
+    "Sundrop Oil": 2,
+    "Gemini Oil (High Quality)": 1,
+    "Freedom Oil (Popular in Odisha)": 1,
+    "Patanjali Oil": 2,
+    "Local Odisha Favorites": 13,
+    "Essential Vegetables": 6,
+    "Leafy Vegetables": 4,
+    "Other Popular Vegetables": 10
+  },
+  "match_type_breakdown": {
+    "Matched": 582
+  }
+}

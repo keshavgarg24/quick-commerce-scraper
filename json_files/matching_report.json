@@ -1,0 +1,171 @@
+{
+  "summary": {
+    "total_products": 743,
+    "products_with_images": 321,
+    "products_without_images": 422,
+    "image_coverage_percentage": 43.2,
+    "matching_success_rate": 43.2
+  },
+  "match_quality": {
+    "90-100%": 71,
+    "80-89%": 127,
+    "70-79%": 123,
+    "<70%": 422
+  },
+  "category_breakdown": {
+    "Face Cream & Face Wash": 68,
+    "Oral Care": 66,
+    "Shampoos & Conditioners": 58,
+    "Deo & Talc": 50,
+    "Baby Care": 43,
+    "Fabric Care": 37,
+    "Hair Oil & Color": 34,
+    "Chocolates": 32,
+    "Soaps & Body Wash": 30,
+    "Biscuits & Cookies Products": 26,
+    "Female Hygiene": 23,
+    "Insecticide & Repellent Products": 20,
+    "Candies & Gum": 19,
+    "Air Fresheners": 17,
+    "Tea": 15
+  },
+  "brand_breakdown": {
+    "Cadbury": 32,
+    "Colgate": 25,
+    "Parle": 20,
+    "Dabur": 20,
+    "Dove": 19,
+    "Britannia": 16,
+    "Garnier": 16,
+    "Johnson": 16,
+    "Himalaya": 14,
+    "Godrej": 13,
+    "Denver": 13,
+    "Real": 12,
+    "Sensodyne": 12,
+    "Mamypoko": 12,
+    "Patanjali": 11
+  },
+  "unmatched_products": [
+    {
+      "title": "Cadbury 5 Star 10.1g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury 5 Star 21gm",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury 5 Star 33g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Choco Bakes 18g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Choco Bakes 57.5g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Choco Shots 16.2g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 67.65
+    },
+    {
+      "title": "Cadbury Choco Shots 8g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 66.35000000000001
+    },
+    {
+      "title": "Cadbury Dairy Milk 46g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Dairy Milk 13.2g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Dairy Milk 21g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Dairy Milk 5.5g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Dairy Milk lolly pop 8g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Gems Surprise Ball 15.8 Gm",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Mini Treats Assorted Chocolate Bars",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Perk 10g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Perk 20g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Silk Fruit & Nut 129g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Silk Roast Almond 58g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Cadbury Temptions Rum & Raisins 70g",
+      "category": "Chocolates",
+      "brand": "Cadbury",
+      "best_score": 0
+    },
+    {
+      "title": "Snickers Chocolate Sticks 22g",
+      "category": "Chocolates",
+      "brand": "Snickers",
+      "best_score": 0
+    }
+  ]
+}

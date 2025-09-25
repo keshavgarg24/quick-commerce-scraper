@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "total_products": 743,
+    "products_with_images": 743,
+    "products_without_images": 0,
+    "image_coverage_percentage": 100.0,
+    "improvement": "+422 products"
+  },
+  "match_quality": {
+    "excellent_70_100": 505,
+    "good_50_69": 233,
+    "fair_30_49": 5,
+    "no_match": 0
+  },
+  "strategy_distribution": {
+    "direct_match": 741,
+    "brand_fallback_Colgate Active Salt": 1,
+    "brand_fallback_Colgate Dental": 1
+  },
+  "files_created": [
+    "complete_final_gc_product.json - Complete catalogue with aggressive matching",
+    "aggressive_matching_report.json - This detailed report"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "start_time": "2025-09-25T12:22:11.777573",
+  "end_time": "2025-09-25T14:15:49.106044",
+  "duration_minutes": 113.62214118333333,
+  "total_products_in_system": 14309,
+  "products_already_scraped": 11250,
+  "products_newly_scraped": 3059,
+  "remaining_products_processed": 3059,
+  "failed_products": 0,
+  "success_rate": "100.00%",
+  "products_with_images": 14294,
+  "products_with_prices": 14295,
+  "categories_covered": 2,
+  "brands_found": 717,
+  "files_created": [
+    "complete_all_scraped_products_20250925_141545.csv",
+    "final_complete_merged_catalogue_20250925_141545.csv"
+  ]
+}
